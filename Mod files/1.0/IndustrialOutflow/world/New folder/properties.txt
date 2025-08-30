@@ -1,0 +1,11 @@
+Palette: 1212121212
+batDepleteCyclesMin: 2
+batDepleteCyclesMax: 7
+batDepleteCyclesMaxIfLessThanTwoLeft: 3
+batDepleteCyclesMaxIfLessThanFiveLeft: 4
+overseersSpawnChance: 0.5
+overseersMin: 1
+overseersMax: 6
+playerGuideOverseerSpawnChance: 0.7
+Room Setting Templates: inside, outside, Cistern
+Subregion: Cistern, Industiral Runoff

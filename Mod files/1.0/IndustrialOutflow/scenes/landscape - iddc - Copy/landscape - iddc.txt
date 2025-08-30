@@ -1,0 +1,5 @@
+iddc_landscape - 2 : 2
+iddc_landscape - 3 : 2
+who gives a fuck : 1
+blurMax : 1
+blurMin : 0

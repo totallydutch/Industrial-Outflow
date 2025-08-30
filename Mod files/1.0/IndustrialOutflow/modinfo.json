@@ -1,0 +1,30 @@
+{
+  "id": "IDDC",
+  "name": "Industrial Outflow",
+  "authors": "TotallyDutch",
+  "description": "A sprawling network of flooded pipes and sewers located under the industrial complexes.",
+  
+  "requirements": [
+    "regionkit",
+    "pom",
+    "rwremix",
+    "crs",
+    "lb-fgf-m4r-ik.modpack"
+  ],
+  "requirements_names": [
+    "RegionKit",
+    "POM",
+    "Rain World Remix",
+    "Custom Regions Support",
+    "The M4rblelous Entity Pack"
+  ],
+  "tags": [
+    "Regions"
+  ],
+  "priorities": [
+    "grinder"
+    "moreslugcats"
+  ]
+  "checksum_override_version": true,
+  "version": "1.0"
+}
